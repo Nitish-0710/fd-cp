@@ -9,14 +9,12 @@ export const useAuth = () => {
 };
 
 export const AuthProvider = ({ children }) => {
-  // Remove TypeScript type annotation
   const [user, setUser] = useState(() => {
     const stored = localStorage.getItem("careerlens_user");
     return stored ? JSON.parse(stored) : null;
   });
 
   const login = useCallback(async (email, _password) => {
-    // Mock login
     await new Promise((r) => setTimeout(r, 800));
     const u = { id: "1", name: email.split("@")[0], email };
     setUser(u);

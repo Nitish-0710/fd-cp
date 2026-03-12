@@ -13,7 +13,6 @@ const UploadResume = () => {
   const handleUpload = async () => {
     if (!file) return;
     setUploading(true);
-    // Mock upload + extraction
     await new Promise((r) => setTimeout(r, 1500));
     setExtractedText(
       "John Doe\nSenior Software Engineer\n\nSkills: React, TypeScript, Node.js, Python, AWS, Docker, PostgreSQL, GraphQL\n\nExperience:\n- 5 years at TechCorp as Lead Frontend Developer\n- 3 years at StartupXYZ as Full Stack Engineer\n\nEducation:\n- B.S. Computer Science, MIT"
